@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "large-print-puzzles"
+version = "0.1.0"
+description = "Generate printable large-print word search and sudoku puzzles (print-ready HTML or SVG, one puzzle per page, with answer keys). No dependencies."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["word-search", "sudoku", "large-print", "printable", "puzzle-generator"]
+
+[project.scripts]
+large-print-puzzles = "large_print_puzzles.cli:main"
+
+[tool.setuptools]
+packages = ["large_print_puzzles"]
